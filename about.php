@@ -3,16 +3,13 @@
 <?php include_once 'functions/helpers.php'; ?>
 
 <?php
-// Khởi tạo ngôn ngữ
-// Xác định ngôn ngữ hiện tại
-$currentLang = detectLanguage();
-
-// Load language content
+// Set language to English only
+$currentLang = 'en';
 $lang = $languages[$currentLang];
 ?>
 
 <!DOCTYPE html>
-<html lang="<?php echo $currentLang; ?>" dir="<?php echo $supportedLanguages[$currentLang]['dir']; ?>">
+<html lang="en" dir="ltr">>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -47,7 +44,7 @@ $lang = $languages[$currentLang];
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
+
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
@@ -66,29 +63,35 @@ $lang = $languages[$currentLang];
     ]);
     ?>
 </head>
-<body class="bg-light text-dark">
+<body class="bg-gray-50 text-gray-900">
     
     <!-- Navigation -->
-    <?php include 'components/navigation.php'; ?>
-    
-    <!-- Breadcrumb -->
-    <section class="py-6 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <?php 
-            breadcrumb([
-                ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
-                ['name' => $lang['aboutTitle']]
-            ]); 
-            ?>
+    <?php include 'components/navigation.php'; ?>    <!-- Header Section -->
+    <section class="pt-20 pb-12 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <div class="text-white">
+                <?php 
+                breadcrumb([
+                    ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
+                    ['name' => $lang['aboutTitle']]
+                ]); 
+                ?>
+            </div>
+            
+            <div class="text-center text-white mt-8">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6"><?php echo $lang['aboutTitle']; ?></h1>
+                <p class="text-xl text-gray-200 max-w-3xl mx-auto">
+                    <?php echo $lang['aboutSubtitle'] ?? 'Learn more about FaceDia and our mission'; ?>
+                </p>
+            </div>
         </div>
     </section>
 
-    <!-- Hero Section -->
-    <section class="py-20 bg-gradient-to-br from-primary/10 via-secondary/10 to-accent/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Hero Section -->    <section class="py-20 bg-gradient-to-br from-pink-50 via-secondary/10 to-blue-50">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="text-center">
                 <h1 class="text-4xl md:text-6xl font-bold mb-6">
-                    <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                    <span class="bg-gradient-to-r from-pink-500 to-cyan-500 bg-clip-text text-transparent">
                         <?php echo $lang['aboutTitle']; ?>
                     </span>
                 </h1>
@@ -101,14 +104,13 @@ $lang = $languages[$currentLang];
                     <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
                         <div class="p-6">
                             <h3 class="text-xl font-semibold mb-4 flex items-center justify-center">
-                                <i data-lucide="play-circle" class="w-6 h-6 mr-2 text-primary"></i>
+                                <i data-lucide="play-circle" class="w-6 h-6 mr-2 text-pink-500"></i>
                                 App Demo Video
                             </h3>
-                            <div class="aspect-video bg-gray-100 rounded-lg overflow-hidden">
-                                <iframe 
+                            <div class="aspect-video bg-gray-100 rounded-lg overflow-hidden">                                <iframe 
                                     width="100%" 
                                     height="100%" 
-                                    src="https://www.youtube.com/embed/JMj_rcOyDIM" 
+                                    src="https://www.youtube.com/embed/JMj_rcOyDIM?autoplay=1&mute=1&controls=1&modestbranding=1&rel=0&fs=1&loop=1&playlist=JMj_rcOyDIM" 
                                     title="FaceDia Demo"
                                     frameborder="0" 
                                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
@@ -117,7 +119,7 @@ $lang = $languages[$currentLang];
                                 ></iframe>
                             </div>
                             <div class="text-center mt-4">
-                                <a href="<?php echo VIDEO_EN_URL; ?>" target="_blank" class="inline-flex items-center text-primary hover:text-primary/80 transition-colors">
+                                <a href="<?php echo VIDEO_EN_URL; ?>" target="_blank" class="inline-flex items-center text-pink-500 hover:text-pink-500/80 transition-colors">
                                     <i data-lucide="external-link" class="w-4 h-4 mr-2"></i>
                                     <?php echo $lang['watchVideo']; ?>
                                 </a>
@@ -131,11 +133,11 @@ $lang = $languages[$currentLang];
 
     <!-- Mission Section -->
     <section class="py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div>
                     <h2 class="text-3xl md:text-4xl font-bold mb-6 flex items-center">
-                        <i data-lucide="target" class="w-8 h-8 mr-3 text-primary"></i>
+                        <i data-lucide="target" class="w-8 h-8 mr-3 text-pink-500"></i>
                         Our Mission
                     </h2>
                     <p class="text-lg text-gray-600 mb-6">
@@ -146,12 +148,12 @@ $lang = $languages[$currentLang];
                     </p>
                     
                     <div class="grid grid-cols-2 gap-4">
-                        <div class="text-center p-4 bg-primary/10 rounded-lg">
-                            <div class="text-2xl font-bold text-primary"><?php echo APP_DOWNLOADS; ?></div>
+                        <div class="text-center p-4 bg-pink-50 rounded-lg">
+                            <div class="text-2xl font-bold text-pink-500"><?php echo APP_DOWNLOADS; ?></div>
                             <div class="text-sm text-gray-600">Downloads</div>
                         </div>
                         <div class="text-center p-4 bg-secondary/10 rounded-lg">
-                            <div class="text-2xl font-bold text-secondary"><?php echo APP_RATING; ?></div>
+                            <div class="text-2xl font-bold text-cyan-500"><?php echo APP_RATING; ?></div>
                             <div class="text-sm text-gray-600">Rating</div>
                         </div>
                     </div>
@@ -160,12 +162,12 @@ $lang = $languages[$currentLang];
                 <div class="grid grid-cols-2 gap-4">
                     <div class="space-y-4">
                         <div class="bg-white rounded-xl p-6 shadow-lg">
-                            <i data-lucide="brain" class="w-8 h-8 text-primary mb-3"></i>
+                            <i data-lucide="brain" class="w-8 h-8 text-pink-500 mb-3"></i>
                             <h3 class="font-semibold mb-2">AI-Powered</h3>
                             <p class="text-sm text-gray-600">Advanced machine learning algorithms</p>
                         </div>
                         <div class="bg-white rounded-xl p-6 shadow-lg">
-                            <i data-lucide="shield-check" class="w-8 h-8 text-secondary mb-3"></i>
+                            <i data-lucide="shield-check" class="w-8 h-8 text-cyan-500 mb-3"></i>
                             <h3 class="font-semibold mb-2">Privacy First</h3>
                             <p class="text-sm text-gray-600">Your data is encrypted and protected</p>
                         </div>
@@ -189,10 +191,10 @@ $lang = $languages[$currentLang];
 
     <!-- Developer Section -->
     <section class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                    <span class="bg-gradient-to-r from-pink-500 to-cyan-500 bg-clip-text text-transparent">
                         <?php echo $lang['developerInfo']; ?>
                     </span>
                 </h2>
@@ -201,24 +203,24 @@ $lang = $languages[$currentLang];
             <div class="max-w-4xl mx-auto">
                 <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
                     <div class="text-center">
-                        <div class="w-24 h-24 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <div class="w-24 h-24 bg-gradient-to-r from-pink-500 to-cyan-500 rounded-full flex items-center justify-center mx-auto mb-6">
                             <i data-lucide="user" class="w-12 h-12 text-white"></i>
                         </div>
                         
-                        <h3 class="text-2xl font-bold text-dark mb-2"><?php echo DEVELOPER_NAME; ?></h3>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2"><?php echo DEVELOPER_NAME; ?></h3>
                         <p class="text-gray-600 mb-6">Lead Developer & Founder</p>
                         
                         <div class="grid md:grid-cols-3 gap-6 text-center">
                             <div class="p-4">
-                                <i data-lucide="mail" class="w-6 h-6 text-primary mx-auto mb-2"></i>
+                                <i data-lucide="mail" class="w-6 h-6 text-pink-500 mx-auto mb-2"></i>
                                 <div class="text-sm text-gray-600">Email</div>
-                                <a href="mailto:<?php echo DEVELOPER_EMAIL; ?>" class="text-primary hover:underline">
+                                <a href="mailto:<?php echo DEVELOPER_EMAIL; ?>" class="text-pink-500 hover:underline">
                                     <?php echo DEVELOPER_EMAIL; ?>
                                 </a>
                             </div>
                             
                             <div class="p-4">
-                                <i data-lucide="map-pin" class="w-6 h-6 text-secondary mx-auto mb-2"></i>
+                                <i data-lucide="map-pin" class="w-6 h-6 text-cyan-500 mx-auto mb-2"></i>
                                 <div class="text-sm text-gray-600">Location</div>
                                 <div class="font-medium"><?php echo DEVELOPER_COUNTRY; ?></div>
                             </div>
@@ -245,7 +247,7 @@ $lang = $languages[$currentLang];
 
     <!-- Technology Section -->
     <section class="py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold mb-4">Technology Behind FaceDia</h2>
                 <p class="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -255,8 +257,8 @@ $lang = $languages[$currentLang];
             
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="text-center">
-                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i data-lucide="cpu" class="w-8 h-8 text-primary"></i>
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="cpu" class="w-8 h-8 text-pink-500"></i>
                     </div>
                     <h3 class="text-xl font-semibold mb-3">Machine Learning</h3>
                     <p class="text-gray-600">
@@ -266,7 +268,7 @@ $lang = $languages[$currentLang];
                 
                 <div class="text-center">
                     <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i data-lucide="eye" class="w-8 h-8 text-secondary"></i>
+                        <i data-lucide="eye" class="w-8 h-8 text-cyan-500"></i>
                     </div>
                     <h3 class="text-xl font-semibold mb-3">Computer Vision</h3>
                     <p class="text-gray-600">
@@ -288,8 +290,8 @@ $lang = $languages[$currentLang];
     </section>
 
     <!-- CTA Section -->
-    <section class="py-20 bg-gradient-to-r from-primary to-secondary">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <section class="py-20 bg-gradient-to-r from-pink-500 to-cyan-500">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
                 Ready to Experience the Future of Skin Analysis?
             </h2>
@@ -298,12 +300,12 @@ $lang = $languages[$currentLang];
             </p>
             <div class="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
                 <a href="<?php echo GOOGLE_PLAY_URL; ?>" target="_blank" 
-                   class="inline-flex items-center px-8 py-4 bg-white text-primary rounded-xl font-semibold hover:bg-gray-100 transition-colors">
+                   class="inline-flex items-center px-8 py-4 bg-white text-pink-500 rounded-xl font-semibold hover:bg-gray-100 transition-colors">
                     <i data-lucide="download" class="w-5 h-5 mr-2"></i>
                     <?php echo $lang['downloadBtn']; ?>
                 </a>
                 <a href="<?php echo langUrl('/contact'); ?>" 
-                   class="inline-flex items-center px-8 py-4 border-2 border-white text-white rounded-xl font-semibold hover:bg-white hover:text-primary transition-colors">
+                   class="inline-flex items-center px-8 py-4 border-2 border-white text-white rounded-xl font-semibold hover:bg-white hover:text-pink-500 transition-colors">
                     <i data-lucide="mail" class="w-5 h-5 mr-2"></i>
                     <?php echo $lang['contactMenu']; ?>
                 </a>

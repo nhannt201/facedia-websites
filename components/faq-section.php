@@ -1,15 +1,14 @@
 <!-- FAQ Section -->
-<section class="section-padding bg-white">
-    <div class="container-custom">
+<section class="py-20 bg-white">
+    <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
         <div class="text-center mb-16">
-            <h2 class="text-4xl lg:text-5xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-6 bg-gradient-to-r from-pink-500 to-blue-500 bg-clip-text text-transparent">
                 <?php echo $lang['faqTitle']; ?>
             </h2>
             <p class="text-xl text-gray-600 max-w-3xl mx-auto">
                 <?php echo $lang['faqSubtitle']; ?>
             </p>
-        </div>
-        
+        </div>        
         <div class="max-w-4xl mx-auto">
             <div class="space-y-6">
                 <!-- FAQ 1 -->

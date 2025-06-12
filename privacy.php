@@ -11,7 +11,7 @@ $lang = $languages[$currentLang];
 ?>
 
 <!DOCTYPE html>
-<html lang="en" dir="ltr">>
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,7 +46,7 @@ $lang = $languages[$currentLang];
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
+
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
@@ -65,30 +65,37 @@ $lang = $languages[$currentLang];
     ]);
     ?>
 </head>
-<body class="bg-light text-dark">
+<body class="bg-gray-50 text-gray-900">
     
     <!-- Navigation -->
-    <?php include 'components/navigation.php'; ?>
-    
-    <!-- Breadcrumb -->
-    <section class="py-6 bg-gray-50">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <?php 
-            breadcrumb([
-                ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
-                ['name' => $lang['privacyTitle']]
-            ]); 
-            ?>
+    <?php include 'components/navigation.php'; ?>    <!-- Header Section -->
+    <section class="pt-20 pb-12 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <div class="text-white">
+                <?php 
+                breadcrumb([
+                    ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
+                    ['name' => $lang['privacyTitle']]
+                ]); 
+                ?>
+            </div>
+            
+            <div class="text-center text-white mt-8">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6"><?php echo $lang['privacyTitle']; ?></h1>
+                <p class="text-xl text-gray-200 max-w-3xl mx-auto">
+                    <?php echo $lang['privacySubtitle'] ?? 'Your privacy is important to us'; ?>
+                </p>
+            </div>
         </div>
     </section>
 
     <!-- Main Content -->
     <main class="py-16">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
                 <!-- Header -->
                 <div class="text-center mb-12">
-                    <h1 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-pink-500 to-cyan-500 bg-clip-text text-transparent">
                         <?php echo $lang['privacyTitle']; ?>
                     </h1>
                     <p class="text-lg text-gray-600">Last updated: January 01, 2025</p>
@@ -106,17 +113,17 @@ $lang = $languages[$currentLang];
 
                     <div class="space-y-8">
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="info" class="w-6 h-6 mr-3 text-primary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="info" class="w-6 h-6 mr-3 text-pink-500"></i>
                                 Interpretation and Definitions
                             </h2>
                             
-                            <h3 class="text-xl font-semibold text-dark mb-3">Interpretation</h3>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-3">Interpretation</h3>
                             <p class="text-gray-700 mb-4">
                                 The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.
                             </p>
                             
-                            <h3 class="text-xl font-semibold text-dark mb-3">Definitions</h3>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-3">Definitions</h3>
                             <p class="text-gray-700 mb-4">For the purposes of this Privacy Policy:</p>
                             
                             <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
@@ -131,14 +138,14 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="database" class="w-6 h-6 mr-3 text-secondary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="database" class="w-6 h-6 mr-3 text-cyan-500"></i>
                                 Collecting and Using Your Personal Data
                             </h2>
                             
-                            <h3 class="text-xl font-semibold text-dark mb-3">Types of Data Collected</h3>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-3">Types of Data Collected</h3>
                             
-                            <h4 class="text-lg font-semibold text-dark mb-2">Personal Data</h4>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Personal Data</h4>
                             <p class="text-gray-700 mb-4">
                                 While using Our Service, We may ask You to provide Us with certain personally identifiable information that can be used to contact or identify You. This may include:
                             </p>
@@ -147,14 +154,14 @@ $lang = $languages[$currentLang];
                                 <li>Pictures from your Device's camera and photo library (with your permission)</li>
                             </ul>
                             
-                            <h4 class="text-lg font-semibold text-dark mb-2">Usage Data</h4>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Usage Data</h4>
                             <p class="text-gray-700 mb-4">
                                 Usage Data is collected automatically when using the Service. This may include information such as Your Device's Internet Protocol address, browser type, browser version, the pages of our Service that You visit, and other diagnostic data.
                             </p>
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                                 <i data-lucide="shield-check" class="w-6 h-6 mr-3 text-accent"></i>
                                 Use of Your Personal Data
                             </h2>
@@ -171,8 +178,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="lock" class="w-6 h-6 mr-3 text-primary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="lock" class="w-6 h-6 mr-3 text-pink-500"></i>
                                 Data Security
                             </h2>
                             
@@ -182,8 +189,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="baby" class="w-6 h-6 mr-3 text-secondary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="baby" class="w-6 h-6 mr-3 text-cyan-500"></i>
                                 Children's Privacy
                             </h2>
                             
@@ -193,7 +200,7 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                                 <i data-lucide="refresh-cw" class="w-6 h-6 mr-3 text-accent"></i>
                                 Changes to this Privacy Policy
                             </h2>
@@ -204,8 +211,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="mail" class="w-6 h-6 mr-3 text-primary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="mail" class="w-6 h-6 mr-3 text-pink-500"></i>
                                 Contact Us
                             </h2>
                             
@@ -214,12 +221,12 @@ $lang = $languages[$currentLang];
                             <div class="bg-gray-50 rounded-lg p-6">
                                 <ul class="space-y-3">
                                     <li class="flex items-center">
-                                        <i data-lucide="mail" class="w-5 h-5 mr-3 text-primary"></i>
-                                        <span>By email: <a href="mailto:<?php echo DEVELOPER_EMAIL; ?>" class="text-primary hover:underline"><?php echo DEVELOPER_EMAIL; ?></a></span>
+                                        <i data-lucide="mail" class="w-5 h-5 mr-3 text-pink-500"></i>
+                                        <span>By email: <a href="mailto:<?php echo DEVELOPER_EMAIL; ?>" class="text-pink-500 hover:underline"><?php echo DEVELOPER_EMAIL; ?></a></span>
                                     </li>
                                     <li class="flex items-center">
-                                        <i data-lucide="globe" class="w-5 h-5 mr-3 text-secondary"></i>
-                                        <span>By visiting: <a href="<?php echo SITE_URL; ?>" class="text-secondary hover:underline"><?php echo SITE_URL; ?></a></span>
+                                        <i data-lucide="globe" class="w-5 h-5 mr-3 text-cyan-500"></i>
+                                        <span>By visiting: <a href="<?php echo SITE_URL; ?>" class="text-cyan-500 hover:underline"><?php echo SITE_URL; ?></a></span>
                                     </li>
                                 </ul>
                             </div>

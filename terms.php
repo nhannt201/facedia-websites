@@ -11,7 +11,7 @@ $lang = $languages[$currentLang];
 ?>
 
 <!DOCTYPE html>
-<html lang="en" dir="ltr">>
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,7 +46,7 @@ $lang = $languages[$currentLang];
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
+
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
@@ -65,30 +65,37 @@ $lang = $languages[$currentLang];
     ]);
     ?>
 </head>
-<body class="bg-light text-dark">
+<body class="bg-gray-50 text-gray-900">
     
     <!-- Navigation -->
-    <?php include 'components/navigation.php'; ?>
-    
-    <!-- Breadcrumb -->
-    <section class="py-6 bg-gray-50">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <?php 
-            breadcrumb([
-                ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
-                ['name' => $lang['termsTitle']]
-            ]); 
-            ?>
+    <?php include 'components/navigation.php'; ?>    <!-- Header Section -->
+    <section class="pt-20 pb-12 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <div class="text-white">
+                <?php 
+                breadcrumb([
+                    ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
+                    ['name' => $lang['termsTitle']]
+                ]); 
+                ?>
+            </div>
+            
+            <div class="text-center text-white mt-8">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6"><?php echo $lang['termsTitle']; ?></h1>
+                <p class="text-xl text-gray-200 max-w-3xl mx-auto">
+                    <?php echo $lang['termsSubtitle'] ?? 'Terms and conditions for using FaceDia'; ?>
+                </p>
+            </div>
         </div>
     </section>
 
     <!-- Main Content -->
     <main class="py-16">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
                 <!-- Header -->
                 <div class="text-center mb-12">
-                    <h1 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-pink-500 to-cyan-500 bg-clip-text text-transparent">
                         <?php echo $lang['termsTitle']; ?>
                     </h1>
                     <p class="text-lg text-gray-600">Last updated: January 01, 2025</p>
@@ -106,8 +113,8 @@ $lang = $languages[$currentLang];
 
                     <div class="space-y-8">
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="file-text" class="w-6 h-6 mr-3 text-primary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="file-text" class="w-6 h-6 mr-3 text-pink-500"></i>
                                 Acceptance of Terms
                             </h2>
                             <p class="text-gray-700 mb-4">
@@ -116,8 +123,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="smartphone" class="w-6 h-6 mr-3 text-secondary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="smartphone" class="w-6 h-6 mr-3 text-cyan-500"></i>
                                 Description of Service
                             </h2>
                             <p class="text-gray-700 mb-4">
@@ -137,7 +144,7 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                                 <i data-lucide="user-check" class="w-6 h-6 mr-3 text-accent"></i>
                                 User Responsibilities
                             </h2>
@@ -152,8 +159,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="camera" class="w-6 h-6 mr-3 text-primary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="camera" class="w-6 h-6 mr-3 text-pink-500"></i>
                                 Image Usage and Privacy
                             </h2>
                             <p class="text-gray-700 mb-4">
@@ -168,8 +175,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="shield" class="w-6 h-6 mr-3 text-secondary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="shield" class="w-6 h-6 mr-3 text-cyan-500"></i>
                                 Limitation of Liability
                             </h2>
                             <p class="text-gray-700 mb-4">
@@ -181,7 +188,7 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                                 <i data-lucide="copyright" class="w-6 h-6 mr-3 text-accent"></i>
                                 Intellectual Property
                             </h2>
@@ -191,7 +198,7 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                                 <i data-lucide="x-circle" class="w-6 h-6 mr-3 text-red-500"></i>
                                 Termination
                             </h2>
@@ -201,8 +208,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="edit-3" class="w-6 h-6 mr-3 text-primary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="edit-3" class="w-6 h-6 mr-3 text-pink-500"></i>
                                 Changes to Terms
                             </h2>
                             <p class="text-gray-700 mb-4">
@@ -211,8 +218,8 @@ $lang = $languages[$currentLang];
                         </section>
 
                         <section>
-                            <h2 class="text-2xl font-bold text-dark mb-4 flex items-center">
-                                <i data-lucide="mail" class="w-6 h-6 mr-3 text-secondary"></i>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                                <i data-lucide="mail" class="w-6 h-6 mr-3 text-cyan-500"></i>
                                 Contact Information
                             </h2>
                             <p class="text-gray-700 mb-4">If you have any questions about these Terms of Service, please contact us:</p>
@@ -220,12 +227,12 @@ $lang = $languages[$currentLang];
                             <div class="bg-gray-50 rounded-lg p-6">
                                 <ul class="space-y-3">
                                     <li class="flex items-center">
-                                        <i data-lucide="user" class="w-5 h-5 mr-3 text-primary"></i>
+                                        <i data-lucide="user" class="w-5 h-5 mr-3 text-pink-500"></i>
                                         <span>Developer: <?php echo DEVELOPER_NAME; ?></span>
                                     </li>
                                     <li class="flex items-center">
-                                        <i data-lucide="mail" class="w-5 h-5 mr-3 text-secondary"></i>
-                                        <span>Email: <a href="mailto:<?php echo DEVELOPER_EMAIL; ?>" class="text-secondary hover:underline"><?php echo DEVELOPER_EMAIL; ?></a></span>
+                                        <i data-lucide="mail" class="w-5 h-5 mr-3 text-cyan-500"></i>
+                                        <span>Email: <a href="mailto:<?php echo DEVELOPER_EMAIL; ?>" class="text-cyan-500 hover:underline"><?php echo DEVELOPER_EMAIL; ?></a></span>
                                     </li>
                                     <li class="flex items-center">
                                         <i data-lucide="map-pin" class="w-5 h-5 mr-3 text-accent"></i>

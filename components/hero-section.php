@@ -1,11 +1,10 @@
 <!-- Hero Section -->
-<section class="relative section-padding overflow-hidden bg-gradient-to-br from-blue-50 via-white to-purple-50">
-    <!-- Background Video -->
+<section class="relative py-20 lg:py-24 overflow-hidden bg-gradient-to-br from-blue-50 via-white to-purple-50">    <!-- Background Video -->
     <div class="absolute inset-0 opacity-10">
         <iframe 
             width="100%" 
             height="100%" 
-            src="https://www.youtube.com/embed/JMj_rcOyDIM?autoplay=1&mute=1&controls=0&modestbranding=1&rel=0&fs=0&loop=1&playlist=JMj_rcOyDIM&showinfo=0" 
+            src="https://www.youtube.com/embed/JMj_rcOyDIM?autoplay=1&mute=1&controls=0&modestbranding=1&rel=0&fs=0&loop=1&playlist=JMj_rcOyDIM&showinfo=0&iv_load_policy=3&start=0" 
             title="FaceDia Background"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
@@ -16,7 +15,7 @@
     <!-- Gradient Overlay -->
     <div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/90"></div>
     
-    <div class="container-custom relative z-10">
+    <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <!-- Text Content - Left Column -->
             <div class="text-center lg:text-left space-y-6">
@@ -66,9 +65,8 @@
                         <div class="w-full h-full bg-black rounded-[2rem] overflow-hidden relative">
                             <!-- Notch -->
                             <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-28 h-5 bg-gray-900 rounded-b-xl z-10"></div>
-                            
-                            <!-- Screen Content -->
-                            <img src="<?php echo getImageUrl('Screenshot_1739807063.png'); ?>" 
+                              <!-- Screen Content -->
+                            <img src="<?php echo getImageUrl('f55cc19c9605295b701416.jpg'); ?>" 
                                  alt="FaceDia App Screenshot" 
                                  class="w-full h-full object-cover"
                                  onerror="this.src='/assets/images/logo.png'">
@@ -89,18 +87,17 @@
 </section>
 
 <!-- Demo Video Section -->
-<section class="section-padding bg-gray-50 demo-video">
-    <div class="container-custom">
+<section class="py-16 bg-gray-50 demo-video">
+    <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
         <div class="max-w-4xl mx-auto text-center">
             <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-800">
                 Watch App Demo
             </h2>
             <div class="bg-white rounded-2xl p-6 shadow-lg">
-                <div class="aspect-video bg-gray-100 rounded-lg overflow-hidden">
-                    <iframe 
+                <div class="aspect-video bg-gray-100 rounded-lg overflow-hidden">                    <iframe 
                         width="100%" 
                         height="100%" 
-                        src="https://www.youtube.com/embed/JMj_rcOyDIM?autoplay=1&mute=1&controls=1&modestbranding=1&rel=0&fs=1" 
+                        src="https://www.youtube.com/embed/JMj_rcOyDIM?autoplay=1&mute=1&controls=1&modestbranding=1&rel=0&fs=1&loop=1&playlist=JMj_rcOyDIM" 
                         title="FaceDia Demo - English"
                         frameborder="0"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 

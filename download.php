@@ -11,7 +11,7 @@ $lang = $languages[$currentLang];
 ?>
 
 <!DOCTYPE html>
-<html lang="en" dir="ltr">>
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,7 +46,7 @@ $lang = $languages[$currentLang];
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
+
     
     <!-- Structured Data -->
     <?php
@@ -84,19 +84,19 @@ $lang = $languages[$currentLang];
 </head>
 <body class="font-sans antialiased">
     
-    <?php include 'components/navigation.php'; ?>
-    
-    <!-- Header Section -->
-    <section class="pt-20 pb-12 gradient-bg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <?php 
-            generateBreadcrumb([
-                ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
-                ['name' => $lang['downloadTitle']]
-            ]); 
-            ?>
+    <?php include 'components/navigation.php'; ?>    <!-- Header Section -->
+    <section class="pt-20 pb-12 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <div class="text-white">
+                <?php 
+                generateBreadcrumb([
+                    ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
+                    ['name' => $lang['downloadTitle']]
+                ]); 
+                ?>
+            </div>
             
-            <div class="text-center text-white">
+            <div class="text-center text-white mt-8">
                 <h1 class="text-4xl md:text-6xl font-bold mb-6"><?php echo $lang['downloadTitle']; ?></h1>
                 <p class="text-xl text-gray-200 max-w-3xl mx-auto">
                     <?php echo $lang['downloadSubtitle']; ?>
@@ -106,8 +106,8 @@ $lang = $languages[$currentLang];
     </section>
 
     <!-- Download Section -->
-    <section class="py-20 bg-light">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="py-20 bg-gray-50">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="text-center">
                 <!-- Main Download Button -->
                 <div class="bg-white rounded-3xl p-12 shadow-xl mb-12">
@@ -115,13 +115,13 @@ $lang = $languages[$currentLang];
                         <img src="/assets/images/logo.png" alt="FaceDia Logo" class="w-full h-full object-contain">
                     </div>
                     
-                    <h2 class="text-3xl font-bold text-dark mb-4">FaceDia</h2>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">FaceDia</h2>
                     <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
                         <?php echo $lang['siteDescription']; ?>
                     </p>
                     
                     <a href="<?php echo GOOGLE_PLAY_URL; ?>" 
-                       class="inline-flex items-center bg-primary text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-opacity-90 transition-colors shadow-lg transform hover:scale-105 duration-300 mb-6">
+                       class="inline-flex items-center bg-pink-500 text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-opacity-90 transition-colors shadow-lg transform hover:scale-105 duration-300 mb-6">
                         <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="h-12 mr-4">
                         <?php echo $lang['downloadBtn']; ?>
                     </a>
@@ -151,13 +151,13 @@ $lang = $languages[$currentLang];
                 <!-- App Info -->
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div class="bg-white rounded-2xl p-8 shadow-lg">
-                        <div class="text-4xl font-bold text-primary mb-2"><?php echo APP_DOWNLOADS; ?></div>
+                        <div class="text-4xl font-bold text-pink-500 mb-2"><?php echo APP_DOWNLOADS; ?></div>
                         <div class="text-gray-600">Total Downloads</div>
                         <p class="text-sm text-gray-500 mt-2">Join thousands of users worldwide</p>
                     </div>
                     
                     <div class="bg-white rounded-2xl p-8 shadow-lg">
-                        <div class="text-4xl font-bold text-secondary mb-2"><?php echo APP_RATING; ?></div>
+                        <div class="text-4xl font-bold text-cyan-500 mb-2"><?php echo APP_RATING; ?></div>
                         <div class="text-gray-600">User Rating</div>
                         <p class="text-sm text-gray-500 mt-2">Based on Google Play reviews</p>
                     </div>
@@ -174,12 +174,12 @@ $lang = $languages[$currentLang];
 
     <!-- System Requirements -->
     <section class="py-20 bg-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold text-center text-dark mb-12">System Requirements</h2>
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">System Requirements</h2>
             
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="bg-gray-50 rounded-2xl p-8">
-                    <h3 class="text-xl font-bold text-dark mb-4 flex items-center">
+                    <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
                         <span class="text-2xl mr-3">📱</span>
                         Android Requirements
                     </h3>
@@ -212,7 +212,7 @@ $lang = $languages[$currentLang];
                 </div>
                 
                 <div class="bg-gray-50 rounded-2xl p-8">
-                    <h3 class="text-xl font-bold text-dark mb-4 flex items-center">
+                    <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center">
                         <span class="text-2xl mr-3">🍎</span>
                         iOS Version
                     </h3>
@@ -227,9 +227,9 @@ $lang = $languages[$currentLang];
     </section>
 
     <!-- FAQ Section -->
-    <section class="py-20 bg-light">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold text-center text-dark mb-12">Frequently Asked Questions</h2>
+    <section class="py-20 bg-gray-50">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Frequently Asked Questions</h2>
             
             <div class="space-y-4">
                 <div class="bg-white rounded-lg shadow-md">

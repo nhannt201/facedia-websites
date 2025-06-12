@@ -11,7 +11,7 @@ $lang = $languages[$currentLang];
 ?>
 
 <!DOCTYPE html>
-<html lang="en" dir="ltr">>
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,7 +46,7 @@ $lang = $languages[$currentLang];
     
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
+
       <!-- Lightbox CSS -->
     <style>
         .lightbox {
@@ -110,18 +110,19 @@ $lang = $languages[$currentLang];
 </head>
 <body class="font-sans antialiased">
     
-    <?php include 'components/navigation.php'; ?>
-    
-    <!-- Header Section -->
-    <section class="pt-20 pb-12 gradient-bg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">            <?php 
-            breadcrumb([
-                ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
-                ['name' => $lang['screenshotsTitle']]
-            ]); 
-            ?>
+    <?php include 'components/navigation.php'; ?>    <!-- Header Section -->
+    <section class="pt-20 pb-12 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
+            <div class="text-white">
+                <?php 
+                breadcrumb([
+                    ['name' => $lang['homeMenu'], 'url' => langUrl('/')],
+                    ['name' => $lang['screenshotsTitle']]
+                ]); 
+                ?>
+            </div>
             
-            <div class="text-center text-white">
+            <div class="text-center text-white mt-8">
                 <h1 class="text-4xl md:text-6xl font-bold mb-6"><?php echo $lang['screenshotsTitle']; ?></h1>
                 <p class="text-xl text-gray-200 max-w-3xl mx-auto">
                     <?php echo $lang['screenshotsSubtitle']; ?>
@@ -131,8 +132,8 @@ $lang = $languages[$currentLang];
     </section>
 
     <!-- Screenshots Gallery -->
-    <section class="py-20 bg-light">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="py-20 bg-gray-50">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 <?php
                 $screenshots = getScreenshots();
@@ -161,16 +162,16 @@ $lang = $languages[$currentLang];
 
     <!-- App Info Section -->
     <section class="py-20 bg-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-dark mb-8">App Information</h2>
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-8">App Information</h2>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
                 <div class="text-center">
-                    <div class="text-4xl font-bold text-primary mb-2"><?php echo APP_DOWNLOADS; ?></div>
+                    <div class="text-4xl font-bold text-pink-500 mb-2"><?php echo APP_DOWNLOADS; ?></div>
                     <div class="text-gray-600">Total Downloads</div>
                 </div>
                 <div class="text-center">
-                    <div class="text-4xl font-bold text-secondary mb-2"><?php echo APP_RATING; ?></div>
+                    <div class="text-4xl font-bold text-cyan-500 mb-2"><?php echo APP_RATING; ?></div>
                     <div class="text-gray-600">User Rating</div>
                 </div>
                 <div class="text-center">
@@ -182,15 +183,15 @@ $lang = $languages[$currentLang];
     </section>
 
     <!-- Download CTA -->
-    <section class="py-20 gradient-bg">
-        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+    <section class="py-20 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600">
+        <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
             <h2 class="text-4xl font-bold text-white mb-6"><?php echo $lang['downloadTitle']; ?></h2>
             <p class="text-xl text-gray-200 mb-10 max-w-2xl mx-auto">
                 <?php echo $lang['downloadSubtitle']; ?>
             </p>
             
             <a href="<?php echo GOOGLE_PLAY_URL; ?>" 
-               class="bg-white text-dark px-10 py-5 rounded-2xl font-bold text-lg hover:bg-gray-100 transition-colors shadow-xl transform hover:scale-105 duration-300 inline-block">
+               class="bg-white text-gray-900 px-10 py-5 rounded-2xl font-bold text-lg hover:bg-gray-100 transition-colors shadow-xl transform hover:scale-105 duration-300 inline-block">
                 <?php echo $lang['downloadBtn']; ?>
             </a>
         </div>

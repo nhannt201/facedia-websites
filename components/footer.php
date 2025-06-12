@@ -1,6 +1,6 @@
 <!-- Footer -->
-<footer class="bg-dark text-white py-16">
-    <div class="container-custom">
+<footer class="bg-gray-900 text-white py-16">
+    <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div class="col-span-1 md:col-span-2">
                 <div class="flex items-center mb-6">
@@ -24,7 +24,7 @@
                 </div>
                 
                 <div class="flex space-x-4">
-                    <a href="<?php echo FACEBOOK_URL; ?>" class="w-10 h-10 bg-primary rounded-full flex items-center justify-center hover:bg-opacity-80 transition-colors">
+                    <a href="<?php echo FACEBOOK_URL; ?>" class="w-10 h-10 bg-pink-500 rounded-full flex items-center justify-center hover:bg-opacity-80 transition-colors">
                         <span class="text-white font-bold">f</span>
                     </a>
                     <a href="<?php echo TWITTER_URL; ?>" class="w-10 h-10 bg-accent rounded-full flex items-center justify-center hover:bg-opacity-80 transition-colors">

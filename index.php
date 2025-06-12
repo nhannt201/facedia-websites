@@ -9,13 +9,12 @@ $lang = $languages[$currentLang];
 ?>
 
 <!DOCTYPE html>
-<html lang="en" dir="ltr">>
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <!-- Preload critical resources -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">      <!-- Preload critical resources -->
     <link rel="preload" href="/assets/images/logo.png" as="image">
-    <link rel="preload" href="/assets/images/en/Screenshot_1739807063.png" as="image">
+    <link rel="preload" href="/assets/images/en/f55cc19c9605295b701416.jpg" as="image">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" as="style">
     
     <!-- SEO Meta Tags -->
@@ -44,11 +43,9 @@ $lang = $languages[$currentLang];
                 }
             }
         }
-    </script>
-    
+    </script>    
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
     
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>

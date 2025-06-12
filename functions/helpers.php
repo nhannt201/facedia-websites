@@ -175,7 +175,7 @@ function generateLanguageSelector() {
     
     foreach($supportedLanguages as $langCode => $langInfo) {
         $selected = $currentLang == $langCode ? 'selected' : '';
-        echo '<option value="' . $langCode . '" ' . $selected . ' class="bg-dark text-white">';
+        echo '<option value="' . $langCode . '" ' . $selected . ' class="bg-gray-900 text-white">';
         echo $langInfo['flag'] . ' ' . $langInfo['name'];
         echo '</option>';
     }

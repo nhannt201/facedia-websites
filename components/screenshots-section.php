@@ -1,8 +1,8 @@
 <!-- Screenshots Gallery -->
-<section class="section-padding bg-gradient-to-br from-gray-50 to-blue-50">
-    <div class="container-custom">
+<section class="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+    <div class="mx-auto px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 2xl:px-40 max-w-none">
         <div class="text-center mb-16">
-            <h2 class="text-4xl lg:text-5xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-6 bg-gradient-to-r from-pink-500 to-blue-500 bg-clip-text text-transparent">
                 <?php echo $lang['screenshotsTitle']; ?>
             </h2>
             <p class="text-xl text-gray-600 max-w-3xl mx-auto">
